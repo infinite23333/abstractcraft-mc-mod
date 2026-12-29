@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abstractcraft:token",
+    "minecraft:book"
+  ],
+  "result": {
+    "id": "abstractcraft:short_drama",
+    "count": 1
+  }
+}

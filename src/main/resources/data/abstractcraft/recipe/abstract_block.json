@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abstractcraft:token",
+    "abstractcraft:token",
+    "abstractcraft:token",
+    "abstractcraft:token",
+    "minecraft:cobblestone"
+  ],
+  "result": {
+    "id": "abstractcraft:abstract_block",
+    "count": 1
+  }
+}

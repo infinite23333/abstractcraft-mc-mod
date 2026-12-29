@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abstractcraft:big_result_block"
+  ],
+  "result": {
+    "id": "abstractcraft:big_result",
+    "count": 9
+  }
+}

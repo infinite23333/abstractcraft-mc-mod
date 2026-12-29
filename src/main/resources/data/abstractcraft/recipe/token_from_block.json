@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abstractcraft:token_block"
+  ],
+  "result": {
+    "id": "abstractcraft:token",
+    "count": 9
+  }
+}

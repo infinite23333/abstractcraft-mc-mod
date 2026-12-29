@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "abstractcraft:block/abstract_block"
+    }
+  }
+}

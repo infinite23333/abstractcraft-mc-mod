@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "abstractcraft",
+	"version": "${version}",
+	"name": "抽象詞元 Abstract Token",
+	"description": "極其抽象的 Minecraft 模組：手搓詞元、拿下大結果、喝大水、睡大覺、練薄肌、不燒心、愛你老己、開箱、看短劇、招募數字員工，還有 2026 網路熱梗評審系統（夯爆了／NPC／拉完了）。",
+	"authors": [
+		"AbstractCraft"
+	],
+	"contact": {},
+	"license": "mitnc1.0",
+	"icon": "assets/abstractcraft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.abstractcraft.AbstractCraft"
+		],
+		"client": [
+			"com.abstractcraft.client.AbstractCraftClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

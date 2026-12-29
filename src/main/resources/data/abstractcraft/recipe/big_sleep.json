@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abstractcraft:token",
+    "#minecraft:wool"
+  ],
+  "result": {
+    "id": "abstractcraft:big_sleep",
+    "count": 1
+  }
+}

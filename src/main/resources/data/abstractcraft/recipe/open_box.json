@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abstractcraft:token",
+    "minecraft:chest"
+  ],
+  "result": {
+    "id": "abstractcraft:open_box",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abstractcraft:token",
+    "minecraft:glass",
+    "minecraft:gold_ingot"
+  ],
+  "result": {
+    "id": "abstractcraft:self_love",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abstractcraft:token",
+    "minecraft:wheat",
+    "minecraft:gunpowder"
+  ],
+  "result": {
+    "id": "abstractcraft:not_heartburn_latiao",
+    "count": 2
+  }
+}

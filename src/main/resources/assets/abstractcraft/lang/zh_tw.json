@@ -1,0 +1,20 @@
+{
+  "itemGroup.abstractcraft.abstract": "抽象詞元",
+  "item.abstractcraft.token": "詞元",
+  "item.abstractcraft.big_result": "大結果",
+  "item.abstractcraft.not_heartburn_latiao": "不燒心辣條",
+  "item.abstractcraft.big_water": "大水",
+  "item.abstractcraft.big_sleep": "大覺",
+  "item.abstractcraft.thin_muscle": "薄肌",
+  "item.abstractcraft.self_love": "愛你老己",
+  "item.abstractcraft.abstractifier": "抽象化器",
+  "item.abstractcraft.short_drama": "短劇",
+  "item.abstractcraft.open_box": "開箱",
+  "item.abstractcraft.npc_certificate": "NPC 證書",
+  "block.abstractcraft.one_man_company": "一人公司",
+  "block.abstractcraft.token_block": "詞元方塊",
+  "block.abstractcraft.big_result_block": "大結果方塊",
+  "block.abstractcraft.abstract_block": "抽象方塊",
+  "effect.abstractcraft.not_heartburn": "不燒心",
+  "effect.abstractcraft.abstract": "抽象"
+}

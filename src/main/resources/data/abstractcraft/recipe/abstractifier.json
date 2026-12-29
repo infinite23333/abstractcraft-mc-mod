@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abstractcraft:token",
+    "abstractcraft:token",
+    "minecraft:stick",
+    "minecraft:amethyst_shard"
+  ],
+  "result": {
+    "id": "abstractcraft:abstractifier",
+    "count": 1
+  }
+}

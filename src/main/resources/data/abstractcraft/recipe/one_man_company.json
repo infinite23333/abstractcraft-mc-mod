@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "T": "abstractcraft:token",
+    "C": "minecraft:crafting_table"
+  },
+  "pattern": [
+    "TTT",
+    "TCT",
+    "TTT"
+  ],
+  "result": {
+    "id": "abstractcraft:one_man_company",
+    "count": 1
+  }
+}

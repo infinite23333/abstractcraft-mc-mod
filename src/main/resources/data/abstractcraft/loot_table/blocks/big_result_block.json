@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "abstractcraft:big_result_block"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "abstractcraft:blocks/big_result_block"
+}

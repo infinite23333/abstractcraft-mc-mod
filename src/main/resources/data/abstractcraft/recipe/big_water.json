@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abstractcraft:token",
+    "minecraft:water_bucket"
+  ],
+  "result": {
+    "id": "abstractcraft:big_water",
+    "count": 2
+  }
+}

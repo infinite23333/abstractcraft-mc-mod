@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abstractcraft:token",
+    "minecraft:paper",
+    "minecraft:gray_dye"
+  ],
+  "result": {
+    "id": "abstractcraft:npc_certificate",
+    "count": 1
+  }
+}

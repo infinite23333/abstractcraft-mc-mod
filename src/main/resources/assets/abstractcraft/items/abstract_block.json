@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "abstractcraft:block/abstract_block"
+  }
+}
